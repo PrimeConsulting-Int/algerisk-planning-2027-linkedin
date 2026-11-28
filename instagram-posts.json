@@ -1,0 +1,86 @@
+[
+ {
+  "n": 1,
+  "at": "2026-12-01T12:00:00[America/Lima]",
+  "cap": "El control se ejecutó al 100 %. La pérdida ocurrió igual.\n\nEn revisiones de riesgo operacional vemos una escena que se repite: la lista está firmada, la conciliación archivada y el indicador de cumplimiento en verde. Y aun así hay una pérdida.\n\nLa evidencia demuestra que la actividad ocurrió. No demuestra que el control podía detectar el error que causó la pérdida.\n\nTres preguntas que hacemos antes de calificar un control como efectivo:\n\n1. ¿El diseño sigue siendo válido después del último cambio de sistema, canal o volumen?\n2. ¿Qué error concreto detecta este control, y cuál deja pasar?\n3. ¿Estamos fortaleciendo la barrera principal o solo sumando revisiones?\n\nUn control ejecutado no siempre es adecuado. Un control documentado no siempre es efectivo.\n\nEn su institución, ¿cuántos controles críticos tienen efectividad comprobada, y no solo ejecución?\n\n📖 Artículo completo en algerisk.org/blog (enlace en la bio).\n\n#GestiónDeRiesgos #RiesgoOperacional #ContinuidadDelNegocio #Resiliencia #GobiernoCorporativo #ALGERisk #BancaLatam",
+  "img": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/ALGERisk-ig-post-01.jpg",
+  "theme": "Efectividad de controles"
+ },
+ {
+  "n": 2,
+  "at": "2026-12-02T12:00:00[America/Lima]",
+  "cap": "Dos incidentes reportados en todo el año. ¿Buena noticia?\n\nPuede serlo. O puede significar que la gente aprendió a no reportar.\n\nEl tablero de una institución con controles sólidos y el de una institución donde se evita reportar pueden verse idénticos.\n\nCuando reportar se asocia con sanciones, observaciones de auditoría o búsqueda de culpables, solo llega lo que ya no se puede ocultar. Las correcciones manuales y los arreglos informales resuelven el día, pero esconden la frecuencia real, el costo y la dependencia de personas clave.\n\nEl efecto en la gestión es directo: una matriz construida con datos incompletos subestima la probabilidad, sobrevalora los controles y posterga inversiones. Después la pérdida parece inesperada, cuando las señales ya estaban ahí.\n\nDónde buscar el subregistro: tickets de soporte, reprocesos, reclamos de clientes, hallazgos de auditoría y alertas de fraude.\n\nEl riesgo más peligroso no siempre es el que aparece en rojo. Es el que nunca llegó a registrarse.\n\n📖 Artículo completo en algerisk.org/blog (enlace en la bio).\n\n#GestiónDeRiesgos #RiesgoOperacional #ContinuidadDelNegocio #Resiliencia #GobiernoCorporativo #ALGERisk #BancaLatam",
+  "img": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/ALGERisk-ig-post-02.jpg",
+  "theme": "Cultura de reporte"
+ },
+ {
+  "n": 3,
+  "at": "2026-12-03T12:00:00[America/Lima]",
+  "cap": "Riesgo residual: bajo. ¿Según qué evidencia?\n\nCuando una matriz muestra el residual en verde, la pregunta incómoda es cuánto de esa reducción viene de controles con efectividad probada, y cuánto de controles que solo existen en el papel.\n\nSi sobrevaloramos los controles, subestimamos el residual. Y eso tiene consecuencias concretas: se acepta una exposición que quizá está fuera del apetito, se posterga el tratamiento y los recursos se van a otros frentes.\n\nLo que repetimos en cada taller: el residual no es una opinión sobre el control. Es la probabilidad y el impacto que quedan después de aplicar controles que han demostrado funcionar frente a ese riesgo en particular.\n\nTres señales de alerta:\n• Controles críticos sin prueba después de un cambio relevante.\n• Incidentes que se repiten pese a controles calificados como efectivos.\n• Residuales que no se mueven aunque el negocio sí cambió.\n\n📖 Artículo completo en algerisk.org/blog (enlace en la bio).\n\n#GestiónDeRiesgos #RiesgoOperacional #ContinuidadDelNegocio #Resiliencia #GobiernoCorporativo #ALGERisk #BancaLatam",
+  "img": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/ALGERisk-ig-post-03.jpg",
+  "theme": "Riesgo residual"
+ },
+ {
+  "n": 4,
+  "at": "2026-12-08T12:00:00[America/Lima]",
+  "cap": "Ticket cerrado. Servicio restablecido. ¿Riesgo tratado?\n\nCasi nunca en el mismo día.\n\nDurante la crisis la prioridad es volver a operar, y está bien. El problema viene después: la operación absorbe la atención y el análisis de causa raíz se posterga, aunque las vulnerabilidades sigan ahí.\n\nProponemos distinguir tres momentos:\n\n1. Servicio recuperado.\n2. Causa identificada y tratada.\n3. Efectividad comprobada, con evidencia de que el riesgo bajó.\n\nSolo en el tercero hay aprendizaje completo.\n\nUn tablero con 96 % de planes de acción completados puede convivir con incidentes que se repiten por la misma causa. Actualizar un procedimiento o dictar una capacitación cierra la acción; no prueba que la causa desapareció.\n\nLa pregunta útil para el comité no es «¿ya se solucionó?». Es «¿qué evidencia tenemos de que no volverá a ocurrir por la misma causa?».\n\n📖 Artículo completo en algerisk.org/blog (enlace en la bio).\n\n#GestiónDeRiesgos #RiesgoOperacional #ContinuidadDelNegocio #Resiliencia #GobiernoCorporativo #ALGERisk #BancaLatam",
+  "img": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/ALGERisk-ig-post-04.jpg",
+  "theme": "Causa raíz"
+ },
+ {
+  "n": 5,
+  "at": "2026-12-09T12:00:00[America/Lima]",
+  "cap": "El riesgo estaba identificado, evaluado y reportado. Lo que faltó fue una decisión.\n\nMuchas exposiciones materiales pasan meses en la matriz sin tratamiento. Y la falta de decisión termina funcionando como una aceptación implícita que nadie aprobó.\n\nPor qué ocurre, según lo que vemos en instituciones de la región:\n• Facultades de aprobación repartidas entre varias instancias.\n• Responsabilidad difusa entre Riesgos, Tecnología, Finanzas, dueños de procesos y Alta Dirección.\n• Normalización: el riesgo aparece tantas veces en el informe que deja de incomodar.\n\nQue no haya habido incidentes no significa que la probabilidad o el impacto hayan bajado.\n\nUna pregunta para el próximo directorio: ¿qué exposiciones materiales llevan más de seis meses sin decisión, y qué lo impide? Y separar dos listas: decisiones pendientes y tratamientos aprobados que todavía no se ejecutan.\n\nEl apetito de riesgo solo tiene sentido si cambia prioridades y presupuesto.\n\n📖 Artículo completo en algerisk.org/blog (enlace en la bio).\n\n#GestiónDeRiesgos #RiesgoOperacional #ContinuidadDelNegocio #Resiliencia #GobiernoCorporativo #ALGERisk #BancaLatam",
+  "img": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/ALGERisk-ig-post-05.jpg",
+  "theme": "Gobierno de riesgos"
+ },
+ {
+  "n": 6,
+  "at": "2026-12-10T12:00:00[America/Lima]",
+  "cap": "Pregunta rápida para quienes trabajan en riesgos, continuidad, auditoría o cumplimiento:\n\n¿Cuál es el mayor obstáculo para que un riesgo identificado reciba una decisión a tiempo?\n\n¿Facultades repartidas, falta de presupuesto, nadie es dueño o el riesgo se normalizó?\n\nCuéntenos en los comentarios un caso, sin nombres. La próxima semana compartimos lo que más se repite.\n\nLee más en algerisk.org/blog (enlace en la bio).\n\n#GestiónDeRiesgos #RiesgoOperacional #ContinuidadDelNegocio #Resiliencia #GobiernoCorporativo #ALGERisk #BancaLatam",
+  "img": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/ALGERisk-ig-post-06.jpg",
+  "theme": "Conversación"
+ },
+ {
+  "n": 7,
+  "at": "2026-12-15T12:00:00[America/Lima]",
+  "cap": "Dos centros de datos, tres nubes y cero resiliencia.\n\nLa redundancia da tranquilidad. Hasta que las alternativas fallan juntas.\n\nSi el sitio principal y el alterno comparten la misma plataforma de identidad, el mismo DNS, el mismo certificado o la misma persona que sabe recuperarlos, en la práctica son una sola alternativa.\n\nTener varios proveedores tampoco garantiza diversificación: muchos se apoyan en la misma infraestructura de fondo. No basta contar proveedores; hay que saber qué comparten, incluida su propia cadena de proveedores.\n\nY alta disponibilidad no es lo mismo que recuperación. Ante una configuración errónea, datos corruptos o ransomware, replicar rápido puede propagar el daño.\n\nLa pregunta que llevaríamos al Comité de Continuidad: ¿qué dependencia podría tumbar varias alternativas al mismo tiempo?\n\n📖 Artículo completo en algerisk.org/blog (enlace en la bio).\n\n#GestiónDeRiesgos #RiesgoOperacional #ContinuidadDelNegocio #Resiliencia #GobiernoCorporativo #ALGERisk #BancaLatam",
+  "img": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/ALGERisk-ig-post-07.jpg",
+  "theme": "Resiliencia tecnológica"
+ },
+ {
+  "n": 8,
+  "at": "2026-12-16T12:00:00[America/Lima]",
+  "cap": "El proceso se recuperó. El cliente sigue sin servicio.\n\nPasa cuando gestionamos la continuidad por áreas y el cliente consume servicios de extremo a extremo.\n\nUn servicio es una cadena: canal, autenticación, base de datos, APIs, proveedores, personas y liquidación. Cada eslabón puede tener su plan aprobado y el servicio igual se cae por una dependencia que nadie mapeó.\n\nLa capacidad degradada hay que probarla, no suponerla. Un ejemplo ilustrativo: un servicio procesa 20.000 operaciones diarias y la contingencia manual cubre unas 700. Ese es el dato que importa en una disrupción, no si el plan existe.\n\nEl siguiente paso de madurez no es escribir más planes. Es conectarlos alrededor de los servicios críticos.\n\nProponemos cambiar la pregunta del comité: de «¿cuántos procesos tienen plan?» a «¿qué servicios podrían superar hoy su tolerancia a la disrupción?».\n\n📖 Artículo completo en algerisk.org/blog (enlace en la bio).\n\n#GestiónDeRiesgos #RiesgoOperacional #ContinuidadDelNegocio #Resiliencia #GobiernoCorporativo #ALGERisk #BancaLatam",
+  "img": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/ALGERisk-ig-post-08.jpg",
+  "theme": "Resiliencia por servicios"
+ },
+ {
+  "n": 9,
+  "at": "2026-12-17T12:00:00[America/Lima]",
+  "cap": "El ataque se contuvo. Los sistemas volvieron. El banco todavía no podía operar.\n\nRecuperar la tecnología y recuperar el negocio son procesos distintos.\n\n• Un sistema disponible no es un servicio disponible: puede responder mientras hay operaciones pendientes, estados inconsistentes y diferencias con terceros.\n• Un respaldo no garantiza integridad: si el atacante alteró registros antes del ransomware, restaurar sin validar puede reintroducir el problema.\n• Cumplir el RTO tecnológico no basta: en un caso ilustrativo, cuatro horas para restaurar y otras seis para validar registros y conciliar.\n\nPor eso proponemos criterios separados para recuperación tecnológica, reanudación operativa y estabilización del servicio. Y una decisión de retorno compartida entre Ciberseguridad, Tecnología, Operaciones, negocio, Riesgos, Cumplimiento y Alta Dirección.\n\n¿Sus pruebas de continuidad incluyen respaldos no confiables o proveedores que no reconectan?\n\n📖 Artículo completo en algerisk.org/blog (enlace en la bio).\n\n#GestiónDeRiesgos #RiesgoOperacional #ContinuidadDelNegocio #Resiliencia #GobiernoCorporativo #ALGERisk #BancaLatam",
+  "img": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/ALGERisk-ig-post-09.jpg",
+  "theme": "Ciberresiliencia"
+ },
+ {
+  "n": 10,
+  "at": "2027-01-05T12:00:00[America/Lima]",
+  "cap": "Tercerizar la gestión de riesgos no terceriza la responsabilidad.\n\nRisk as a Service, o RaaS, puede dar a instituciones de distintos tamaños acceso a especialistas, metodologías y herramientas que por su cuenta tardarían años en construir. Y puede integrar lo que hoy está fragmentado: la caída de un proveedor de nube es, a la vez, un tema de tecnología, continuidad, riesgo operacional, cumplimiento y Alta Dirección.\n\nPero tiene condiciones:\n• El proveedor de RaaS es un tercero crítico y se evalúa como tal: concentración de información sensible, dependencia y continuidad del servicio.\n• Si usa IA, necesita gobierno, trazabilidad y supervisión humana, con referencias como ISO/IEC 42001 y NIST AI RMF.\n• El éxito no se mide por las actividades que ejecuta el proveedor, sino por si la institución decide mejor y a tiempo.\n\nLa pregunta antes de contratar: ¿estoy comprando una plataforma para administrar información o una capacidad que mejora mis decisiones de riesgo?\n\n📖 Artículo completo en algerisk.org/blog (enlace en la bio).\n\n#GestiónDeRiesgos #RiesgoOperacional #ContinuidadDelNegocio #Resiliencia #GobiernoCorporativo #ALGERisk #BancaLatam",
+  "img": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/ALGERisk-ig-post-10.jpg",
+  "theme": "Risk as a Service"
+ },
+ {
+  "n": 11,
+  "at": "2027-01-06T12:00:00[America/Lima]",
+  "cap": "Cinco preguntas que llevaríamos al primer comité de riesgos de 2027:\n\n1. ¿Qué controles críticos tienen efectividad comprobada, y no solo ejecución?\n2. ¿Qué exposiciones materiales llevan más de seis meses sin decisión?\n3. ¿Cuántos incidentes se cerraron sin análisis de causa raíz?\n4. ¿Qué dependencia compartida podría tumbar varias alternativas a la vez?\n5. ¿Qué servicios críticos podrían superar hoy su tolerancia a la disrupción?\n\nNinguna se responde con un indicador en verde. Todas piden evidencia.\n\n¿Cuál agregaría usted?\n\n📚 Cada pregunta tiene un artículo detrás en algerisk.org/blog (enlace en la bio).\n\n#GestiónDeRiesgos #RiesgoOperacional #ContinuidadDelNegocio #Resiliencia #GobiernoCorporativo #ALGERisk #BancaLatam",
+  "img": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/ALGERisk-ig-post-11.jpg",
+  "theme": "Agenda del comité 2027"
+ },
+ {
+  "n": 12,
+  "at": "2027-01-07T12:00:00[America/Lima]",
+  "cap": "Para quienes prefieren escuchar en vez de leer.\n\nEn el podcast de ALGERisk llevamos a formato audio los temas que trabajamos todos los días con instituciones financieras de la región: riesgos no financieros, continuidad, seguridad de la información, gobierno corporativo, control interno y cumplimiento.\n\nEpisodios breves, pensados para el trayecto al trabajo o el rato antes del comité.\n\nSi tuviera que elegir un tema para el próximo episodio, ¿cuál sería?\n\n🎧 Escúchalo en algerisk.org/podcast (enlace en la bio).\n\n#GestiónDeRiesgos #RiesgoOperacional #ContinuidadDelNegocio #Resiliencia #GobiernoCorporativo #ALGERisk #BancaLatam",
+  "img": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/ALGERisk-ig-post-12.jpg",
+  "theme": "Podcast ALGERisk"
+ }
+]

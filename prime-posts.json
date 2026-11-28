@@ -1,0 +1,51 @@
+[
+ {
+  "id": "P1",
+  "texto": "Hace un año, el 27 de noviembre de 2025, la Junta Monetaria aprobó el nuevo Reglamento sobre Riesgo Operacional de República Dominicana. Se publicó en abril de 2026 y la Superintendencia de Bancos ya sometió a consulta la modificación de su instructivo de aplicación.\n\nPara el directorio, la pregunta ya no es qué dice la norma. Es si la entidad puede demostrar que la cumple.\n\nCinco preguntas que recomendamos llevar a la próxima sesión:\n\n1. ¿El apetito y la tolerancia al riesgo operacional están aprobados y se usan para decidir?\n2. ¿La base de eventos de pérdida está completa, o depende de lo que cada área decide reportar?\n3. ¿Los controles clave tienen efectividad probada, y no solo ejecución?\n4. ¿Los riesgos de nuevos productos, cambios tecnológicos y terceros se evalúan antes de salir a producción?\n5. ¿El directorio recibe información que le permita decidir, o solo indicadores en verde?\n\nEn Prime Consulting acompañamos a entidades financieras de la región a pasar del cumplimiento formal a una gestión del riesgo que se puede demostrar.\n\n#RiesgoOperacional #RepúblicaDominicana #GobiernoCorporativo #Cumplimiento",
+  "image_url": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/Prime-P1.png"
+ },
+ {
+  "id": "P2",
+  "texto": "Caso: cuando el BIA local y el de casa matriz no hablan el mismo idioma.\n\nUna entidad de servicios financieros que opera en la región como parte de un grupo internacional nos pidió revisar su análisis de impacto al negocio. El reto no era hacer otro BIA, sino alinear el marco local con los lineamientos corporativos sin dejar de cumplir al regulador del país.\n\nLo que abordamos:\n• Un mismo lenguaje para criticidad, tiempos objetivo de recuperación y dependencias.\n• Trazabilidad entre los requisitos corporativos y los locales, para que una auditoría de cualquiera de los dos encuentre respuesta.\n• Escenarios de interrupción que reflejan la operación real del país, no solo los del grupo.\n\nLa lección para cualquier filial: cumplir con la casa matriz y con el supervisor local no son dos proyectos. Es un solo marco bien diseñado.\n\n¿Su BIA resistiría una revisión de casa matriz y otra del supervisor en la misma semana?\n\n#ContinuidadDelNegocio #BIA #ResilienciaOperativa #GestiónDeRiesgos",
+  "image_url": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/Prime-P2.png"
+ },
+ {
+  "id": "P3",
+  "texto": "Un plan de continuidad aprobado no es lo mismo que una organización preparada para una crisis.\n\nAsí construimos un marco de gestión de crisis, continuidad y resiliencia en cuatro fases:\n\n1. Diagnóstico: dónde está la entidad frente a la norma local y las buenas prácticas, y qué servicios no pueden detenerse.\n2. Diseño: quién decide en una crisis, con qué umbrales, y cómo se recupera cada servicio crítico.\n3. Implementación: planes, comunicación de crisis, terceros críticos y pruebas con escenarios que incomodan.\n4. Transferencia: el equipo de la entidad queda entrenado y con indicadores para el directorio.\n\nEl detalle de cada fase, en el documento.\n\n#GestiónDeCrisis #ContinuidadDelNegocio #ResilienciaOperativa #ISO22301",
+  "document_url": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/Prime-Marco-Crisis-Continuidad-Resiliencia.pdf",
+  "title": "Marco de crisis, continuidad y resiliencia en 4 fases"
+ },
+ {
+  "id": "P4",
+  "texto": "Los incidentes más difíciles de gestionar no siempre empiezan dentro de la entidad. Empiezan en un proveedor.\n\nPreparamos 12 preguntas para revisar su programa de gestión de riesgo de terceros antes de cerrar el año. Están agrupadas en cuatro bloques: inventario y criticidad, concentración y contratos, monitoreo y continuidad, y salida y gobierno.\n\nLa regla es simple: responda solo con lo que pueda demostrar. Cada «no» o «no sé» es una prioridad para 2027.\n\nGuarde el documento y compártalo con su equipo de riesgos, compras y tecnología.\n\n#RiesgoDeTerceros #TPRM #GestiónDeRiesgos #ResilienciaOperativa",
+  "document_url": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/Prime-Checklist-Riesgo-de-Terceros.pdf",
+  "title": "12 preguntas para su programa de riesgo de terceros"
+ },
+ {
+  "id": "P5",
+  "texto": "Presentamos FinRisk IA Solutions, la línea de soluciones de inteligencia artificial de Prime Consulting International.\n\nAcompañamos a bancos, cajas, aseguradoras y fondos de pensiones de Latinoamérica en gestión de riesgos, continuidad, gobierno y cumplimiento. FinRisk nace de una pregunta que escuchamos en casi todos los comités: ¿cómo usamos la IA sin perder el control?\n\nNuestra respuesta tiene cuatro frentes:\n• Agentes de IA especializados en riesgo operacional, continuidad y cumplimiento.\n• Tableros de inteligencia de riesgo que funcionan dentro de la intranet de la entidad.\n• Gobierno de IA alineado con marcos como ISO/IEC 42001 y NIST AI RMF.\n• Formación para que los equipos usen la IA con criterio.\n\nTodo con el mismo principio: la IA propone, las personas deciden.\n\nConozca más en finrisk-ia-solutions.netlify.app\n\n#InteligenciaArtificial #GestiónDeRiesgos #FinRisk #IAResponsable",
+  "image_url": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/Prime-P5.png"
+ },
+ {
+  "id": "Y1",
+  "texto": "Pregunta para quienes gestionan riesgo operacional: ¿qué le quita más horas a su equipo cada mes?\n\nA. Consolidar las matrices de riesgo de todas las áreas\nB. Registrar y conciliar los eventos de pérdida\nC. Perseguir el avance de los planes de acción\nD. Armar el informe para el comité\n\nRespóndame con la letra en los comentarios.\n\nA quienes comenten les muestro, en una demo de 20 minutos, cómo lo resolvemos con OpRisk Suite de FinRisk IA Solutions:\n• Mapa de riesgo inherente y residual, con los riesgos críticos priorizados.\n• Registro de eventos de pérdida y recuperaciones por categoría de Basilea.\n• Indicadores clave de riesgo con alertas.\n• Planes de acción y efectividad de controles, con responsables y fechas.\n• Riesgo de terceros y de proyectos en el mismo tablero.\n• Informe para el comité exportable a Word.\n\nFunciona en el navegador, importa sus datos desde Excel o CSV y puede operar dentro de la intranet de la entidad.\n\n#RiesgoOperacional #GestiónDeRiesgos #FinRisk",
+  "image_url": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/Prime-Y1.png",
+  "link": "https://finrisk-ia-solutions.netlify.app/?utm_source=linkedin&utm_medium=perfil_yuri&utm_campaign=demo_oprisk_suite&utm_content=y1#contacto",
+  "link_title": "OpRisk Suite · Agende una demo de 20 minutos"
+ },
+ {
+  "id": "P6",
+  "texto": "Del Excel al comité: así cambia una autoevaluación de riesgos y controles con FinRisk.\n\nAntes: matrices en hojas de cálculo que cada área llena a su manera, consolidación manual y un informe que llega al comité cuando los datos ya cambiaron.\n\nCon FinRisk:\n• Un solo formato de evaluación para todas las áreas, con criterios de probabilidad e impacto definidos.\n• Consolidación automática del riesgo inherente y residual, y de la efectividad de los controles.\n• Brechas de control priorizadas y planes de acción con responsable y fecha.\n• Un tablero listo para el comité, que funciona dentro de la intranet de la entidad.\n\nEl gestor de riesgos deja de consolidar y vuelve a analizar.\n\n¿Quiere verlo funcionando? Escríbanos a informes@primeconsulting-int.com\n\n#RCSA #RiesgoOperacional #FinRisk #InteligenciaArtificial",
+  "image_url": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/Prime-P6.png"
+ },
+ {
+  "id": "P7",
+  "texto": "La IA propone. El comité decide.\n\nCuando una entidad financiera usa IA en la gestión de riesgos, aparece un riesgo nuevo: decisiones apoyadas en resultados que nadie puede explicar ni auditar.\n\nPor eso, en FinRisk cada despliegue incluye su propio gobierno de IA:\n• Inventario de casos de uso y clasificación por criticidad.\n• Evaluación de riesgos de cada solución antes de ponerla en producción.\n• Trazabilidad: qué datos usó el modelo y qué recomendó.\n• Supervisión humana obligatoria en las decisiones que importan.\n• Pruebas y monitoreo continuo del desempeño.\n\nNos apoyamos en marcos como ISO/IEC 42001, ISO/IEC 23894 y NIST AI RMF.\n\nLa pregunta para el directorio no es si usar IA. Es cómo demostrar que está bajo control.\n\n#IAResponsable #GobiernoDeIA #GestiónDeRiesgos #FinRisk",
+  "image_url": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/Prime-P7.png"
+ },
+ {
+  "id": "P8",
+  "texto": "¿Qué hace un agente de IA en un área de riesgos?\n\nNo reemplaza al analista. Le quita lo repetitivo:\n• Redacta riesgos con la estructura de consecuencia, evento y causa, listos para revisar.\n• Revisa contratos de proveedores y marca las cláusulas faltantes de auditoría, continuidad o salida.\n• Prepara borradores de informes para el comité a partir de los datos del período.\n• Responde consultas sobre la normativa interna y regulatoria de la entidad.\n\nCada agente de FinRisk se entrega con sus instrucciones, manual de uso, pruebas documentadas e informe de cierre. Y siempre con una persona revisando antes de que algo llegue al comité.\n\nAgende una demo de 30 minutos: informes@primeconsulting-int.com\n\n#AgentesDeIA #GestiónDeRiesgos #FinRisk #InteligenciaArtificial",
+  "image_url": "https://raw.githubusercontent.com/PrimeConsulting-Int/algerisk-planning-2027-linkedin/main/Prime-P8.png"
+ }
+]
